@@ -16,6 +16,7 @@ Dengan desain yang ramah pengguna, aplikasi ini diharapkan dapat membentuk kebia
 
 ## Fitur Aplikasi
 Berikut fitur utama yang dirancang dalam prototype Figma:
+
 ✔ Dashboard Utama
 1. Informasi ringkas tentang progres daur ulang pengguna
 2. Akses cepat ke fitur penting
