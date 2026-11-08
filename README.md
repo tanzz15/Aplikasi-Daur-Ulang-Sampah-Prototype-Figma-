@@ -1,46 +1,90 @@
-# Aplikasi Daur Ulang Sampah (UI/UX Figma Prototype)
-🔗 Figma Prototype:
-https://www.figma.com/proto/A4qiwErXUZTLLb28QRlQpc/Final-Project-IMK?node-id=1-985&amp;t=5iagHC5yThXG4sMq-1 
+# ♻️ Aplikasi Daur Ulang Sampah
+### UI/UX Design & Interactive Figma Prototype
 
-## Latar Belakang
-Projek ini dikembangkan sebagai tugas mata kuliah Interaksi Manusia dan Komputer (IMK) yang berfokus pada perancangan aplikasi untuk pengolahan dan daur ulang sampah.
-Peningkatan jumlah sampah menyebabkan berbagai masalah lingkungan seperti pencemaran air, udara, dan tanah. Masyarakat membutuhkan solusi praktis agar dapat mengelola sampah mereka secara lebih bertanggung jawab dan efisien.
+<p align="center">
+  **Merancang pengalaman digital untuk mendukung pengelolaan sampah dan kebiasaan daur ulang yang lebih baik.**
+</p>
 
-Aplikasi daur ulang ini dirancang untuk:
-1. meningkatkan kesadaran masyarakat,
-2. memberikan edukasi tentang jenis-jenis sampah,
-3. mempermudah proses daur ulang,
-4. dan menciptakan pengalaman pengguna yang mudah, intuitif, dan menyenangkan sesuai prinsip IMK.
+<p align="center">
+  <a href="https://www.figma.com/proto/A4qiwErXUZTLLb28QRlQpc/Final-Project-IMK?node-id=1-985&t=5iagHC5yThXG4sMq-1">
+    **🔗 Explore Interactive Figma Prototype**
+  </a>
+</p>
 
-Dengan desain yang ramah pengguna, aplikasi ini diharapkan dapat membentuk kebiasaan positif dan mendukung perubahan perilaku dalam pengelolaan sampah sehari-hari.
+---
 
-## Fitur Aplikasi
-Berikut fitur utama yang dirancang dalam prototype Figma:
+## 📌 Tentang Proyek
 
-✔ Dashboard Utama
-1. Informasi ringkas tentang progres daur ulang pengguna
-2. Akses cepat ke fitur penting
+**Aplikasi Daur Ulang Sampah** merupakan proyek UI/UX Design yang dikembangkan sebagai tugas akhir mata kuliah **Interaksi Manusia dan Komputer (IMK)**.
 
-✔ Panduan Jenis Sampah
-1. Penjelasan tentang kategori sampah: organik, anorganik, B3, dan lainnya
-2. Edukasi cara pengolahan yang benar
+Proyek ini berangkat dari permasalahan meningkatnya jumlah sampah dan rendahnya kesadaran masyarakat dalam melakukan pemilahan serta pengelolaan sampah secara bertanggung jawab.
 
-✔ Lokasi Tempat Daur Ulang Terdekat
-1. Pencarian lokasi bank sampah / tempat pengolahan
-2. Petunjuk arah
+Aplikasi ini dirancang untuk membantu masyarakat memperoleh informasi mengenai jenis sampah, menemukan lokasi daur ulang, mengetahui jadwal pengangkutan, serta berpartisipasi dalam kegiatan komunitas lingkungan.
 
-✔ Jadwal Pengangkutan Sampah
-1. Informasi jadwal pickup berdasarkan wilayah
+Fokus utama proyek ini adalah menciptakan pengalaman pengguna yang intuitif, mudah dipahami, dan nyaman digunakan melalui penerapan prinsip-prinsip Interaksi Manusia dan Komputer.
 
-✔ Komunitas & Forum
-1. Menghubungkan pengguna dengan kegiatan daur ulang
-2. Berbagi tips dan edukasi
+## ✨ Fitur yang Dirancang
 
-✔ Sistem Poin / Reward
-1. Pengguna dapat menukar poin dari aktivitas daur ulang
-2. Memberikan motivasi agar pengguna tetap konsisten
+### 🏠 1. Dashboard Utama
+- Menampilkan ringkasan progres aktivitas daur ulang pengguna.
+- Menyediakan akses cepat ke fitur utama aplikasi.
 
-## Tools & Teknologi
-1. Figma (UI Design + Prototyping)
-2. Prinsip IMK: Konsistensi, Visibilitas, Feedback, Kemudahan Navigasi
-3. Color Palettes & Typography sesuai kaidah desain
+### 🗂️ 2. Panduan Jenis Sampah
+- Mengenalkan kategori sampah seperti organik, anorganik, dan B3.
+- Memberikan informasi mengenai cara pemilahan dan pengolahan sampah yang tepat.
+
+### 📍 3. Lokasi Daur Ulang Terdekat
+- Membantu pengguna menemukan bank sampah dan tempat pengolahan sampah.
+- Menyediakan rancangan petunjuk arah menuju lokasi.
+
+### 🗓️ 4. Jadwal Pengangkutan Sampah
+- Menampilkan informasi jadwal pengangkutan sampah berdasarkan wilayah pengguna.
+- Membantu pengguna mengetahui waktu pengambilan sampah.
+
+### 👥 5. Komunitas & Forum
+- Menyediakan ruang interaksi bagi pengguna yang peduli terhadap lingkungan.
+- Mendukung berbagi informasi, tips, dan edukasi mengenai daur ulang.
+
+### 🎁 6. Sistem Poin & Reward
+- Merancang sistem poin dari aktivitas daur ulang.
+- Memberikan motivasi melalui konsep penukaran poin dengan reward.
+
+## 🎨 Design Principles
+
+Dalam proses perancangan, proyek ini menerapkan beberapa prinsip Interaksi Manusia dan Komputer:
+
+| Prinsip | Penerapan |
+|---|---|
+| Consistency | Menjaga konsistensi elemen dan tampilan antarmuka |
+| Visibility | Memastikan informasi penting mudah ditemukan |
+| Feedback | Memberikan respons visual terhadap interaksi pengguna |
+| Navigation | Mempermudah perpindahan antarhalaman |
+| User-Friendly | Mengutamakan kemudahan dan kenyamanan pengguna |
+
+## 🛠️ Tools & Technologies
+
+- **Figma** – UI Design dan Interactive Prototyping
+- **Color Palette** – Pemilihan warna yang sesuai dengan tema lingkungan
+- **Typography** – Pengaturan hierarki dan keterbacaan teks
+- **IMK Principles** – Pedoman perancangan interaksi pengguna
+
+## 🔗 Prototype Preview
+
+Lihat dan coba alur interaksi aplikasi melalui Figma:
+
+**[Open Figma Interactive Prototype](https://www.figma.com/proto/A4qiwErXUZTLLb28QRlQpc/Final-Project-IMK?node-id=1-985&t=5iagHC5yThXG4sMq-1)**
+
+## 🎯 Project Objectives
+
+Melalui proyek ini, tujuan yang ingin dicapai adalah:
+- Menerapkan prinsip Interaksi Manusia dan Komputer dalam perancangan antarmuka.
+- Mengembangkan kemampuan UI/UX Design menggunakan Figma.
+- Merancang alur navigasi dan interaksi yang mudah dipahami.
+- Menghasilkan prototype aplikasi yang berorientasi pada kebutuhan pengguna.
+- Mengangkat isu lingkungan melalui solusi berbasis desain digital.
+
+---
+
+<p align="center">
+  **Designed as an IMK Final Project**
+</p>
